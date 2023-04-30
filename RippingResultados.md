@@ -27,3 +27,7 @@ El código completo de la modificación lo pueden mirar en este repositorio en l
 * Se pueden evaluar páginas que están protegidas a través de un proceso de autenticación / autorización. (Soporte para login)
 * Guarda en un repositorio temporal el DOM de cada una de las páginas navegadas para evitar procesarlas nuevamente.
 * Se crea un Grafo con todas las posibles conexiones de los links navegados. (Ver resultados)
+
+## Problemas encontrados
+
+* No se evidenciaron errores que pudieramos detectar con el Ripper
