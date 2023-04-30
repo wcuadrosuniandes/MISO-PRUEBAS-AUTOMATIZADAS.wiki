@@ -5,6 +5,7 @@
 * Pruebas mas completas y validación de todos los escenarios
 * Mejora la cobertura de la prueba, ya que el Ripping almacena la traza de eventos que se han ejecutado y con esto se puede cubrir más elementos de la aplicación
 
+
 **Desventajas:**
 
 * La ejecución de Ripping puede llegar a demandar un poco más de recursos de máquina y en tiempo en comparación con los Monkey Tests
