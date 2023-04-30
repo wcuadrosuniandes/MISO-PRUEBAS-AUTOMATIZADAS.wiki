@@ -1,11 +1,19 @@
 
 **Ventajas:**
 
+***
+
 * Se pueden identificar fallas de la aplicación que serían muy dificiles de dectectar con la capacidad humana por medio de logs y capturas de pantalla.
 * La configuración y ejecución fue muy sencilla.
 * Los resultados finales se encuentran unas capturas de pantalla y un video con las operaciones realizadas
+* Se puede limitar la cantidad de eventos a ejecutar.
+* Se ejecuta mucho mas rapido que utilizar Ripping.
+* Una buena técnica para probar la confiabilidad del software y realizar pruebas de carga.
+
 
 **Desventajas:**
+
+***
 
 * Dependiendo de las características de los equipos, no permite que se ejecute tan fácilmente las pruebas
 * Resultados distintos así se realicen el mismo proceso
